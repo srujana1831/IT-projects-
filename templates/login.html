@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portal Login</title>
+</head>
+<body>
+<div style="max-width: 400px; margin: 50px auto; font-family: Arial, sans-serif;">
+    <h2>Portal Login</h2>
+
+    {% if error %}
+        <p style="color: red;">{{ error }}</p>
+    {% endif %}
+
+    <!-- Local Database Login Form -->
+    <form method="POST" action="/login" style="margin-bottom: 20px;">
+        <div style="margin-bottom: 15px;">
+            <label>Username</label>
+            <input type="text" name="username" required style="width: 100%; padding: 8px;">
+        </div>
+        <div style="margin-bottom: 15px;">
+            <label>Password</label>
+            <input type="password" name="password" required style="width: 100%; padding: 8px;">
+        </div>
+        <button type="submit" style="width: 100%; padding: 10px; background-color: #28a745; color: white; border: none;">Login Locally</button>
+    </form>
+
+    <hr style="margin: 20px 0;">
+
+    <!-- Okta SSO Login Button -->
+    <a href="/login/okta" style="display: block; text-align: center; padding: 10px; background-color: #007bff; color: white; text-decoration: none;">Login with Okta SSO</a>
+</div>
+</body>
+</html>
