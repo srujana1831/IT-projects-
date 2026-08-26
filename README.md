@@ -104,7 +104,7 @@ git init
 git add .
 git commit -m "Initial commit - IAM portal with Okta SSO and MySQL logging complete"
 git branch -M main
-git remote add origin [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git)
+git remote add origin [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/srujana1831/YOUR_REPOSITORY_NAME.git)
 git push -u origin main
 🌟 Future Enhancements
 Role-based access control (RBAC)
@@ -114,7 +114,13 @@ Multi-factor authentication (MFA)
 Admin dashboard for user management
 
 Exportable audit logs# IT projects - Flask app with Okta SSO and MySQL logging
+ 🔐 IT Projects – IAM Portal
 
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Flask](https://img.shields.io/badge/Flask-Framework-lightgrey)
+![Okta](https://img.shields.io/badge/Okta-SSO-orange)
+![MySQL](https://img.shields.io/badge/MySQL-Database-blue)
+![Docker](https://img.shields.io/badge/Docker-Deployment-0db7ed)
 
 
 ##📜 License
