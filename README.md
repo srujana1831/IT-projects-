@@ -1,3 +1,21 @@
+Exportable audit logs# IT projects - Flask app with Okta SSO and MySQL logging
+ 🔐 IT Projects – IAM Portal
+
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Flask](https://img.shields.io/badge/Flask-Framework-lightgrey)
+![Okta](https://img.shields.io/badge/Okta-SSO-orange)
+![MySQL](https://img.shields.io/badge/MySQL-Database-blue)
+![Docker](https://img.shields.io/badge/Docker-Deployment-0db7ed)
+
+📚 Table of Contents
+Features
+Tech Stack
+Setup and Installation
+Database Schema
+Environment Variables
+Security Notes
+Pushing to GitHub
+Screenshots
 
 IT-projects-
 Repository navigation
@@ -27,15 +45,6 @@ Python Flask MySQL Okta Docker License
 
 A secure web-based Identity and Access Management portal built with Python (Flask) and Okta OAuth 2.0 / OpenID Connect, backed by a MySQL database for automated session handling and login auditing.
 
-📚 Table of Contents
-Features
-Tech Stack
-Setup and Installation
-Database Schema
-Environment Variables
-Security Notes
-Pushing to GitHub
-Screenshots
 Future Enhancements A secure web-based Identity and Access Management portal built with Python (Flask) and *Okta OAuth 2.0 / OpenID Connect, backed by a *MySQL database for automated session handling and login auditing.
 🚀 Features
 Single Sign-On (SSO): Secure enterprise authentication via Okta.
