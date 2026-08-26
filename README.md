@@ -54,7 +54,8 @@ Run locally:
 
 flask run
 
-🗄️ Database Schema
+##🗄️ Database Schema
+
 CREATE TABLE users (
     id INT AUTO_INCREMENT PRIMARY KEY,
     username VARCHAR(100) NOT NULL,
@@ -77,7 +78,7 @@ users – stores user details
 
 login_logs – records login attempts with timestamps
 
-📦 Deployment Notes
+##📦 Deployment Notes
 
 Use Gunicorn + Nginx for production
 
@@ -85,13 +86,13 @@ Enable HTTPS for secure communication
 
 Optional: Docker Compose for containerized deployment
 
-👨‍💻 Author
+##👨‍💻 Author
 
 Copyright Holder: [Srujana]
 
 Developed by Srujana (Code Writer)
 
-📜 License
+##📜 License
 
 This project is licensed under the MIT License.
 
